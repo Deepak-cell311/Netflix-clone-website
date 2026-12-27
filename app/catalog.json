@@ -1,0 +1,10 @@
+[
+ {"id":"tidal-archive","title":"Tidal Archive","year":2026,"genre":"Mystery","minutes":104,"description":"A coastal archivist uncovers a message from a vanished research vessel.","color":"teal"},
+ {"id":"orbit-nine","title":"Orbit Nine","year":2025,"genre":"Sci-fi","minutes":113,"description":"Nine engineers must rebuild a stranded orbital observatory.","color":"violet"},
+ {"id":"paper-trails","title":"Paper Trails","year":2026,"genre":"Drama","minutes":98,"description":"Three siblings reunite to restore their grandfather's bookshop.","color":"amber"},
+ {"id":"signal-falls","title":"Signal Falls","year":2024,"genre":"Sci-fi","minutes":102,"description":"An amateur radio operator receives transmissions from an impossible future.","color":"blue"},
+ {"id":"the-last-map","title":"The Last Map","year":2025,"genre":"Mystery","minutes":91,"description":"An apprentice cartographer follows a blank region on an ancient map.","color":"rose"},
+ {"id":"weekend-crew","title":"Weekend Crew","year":2026,"genre":"Comedy","minutes":87,"description":"Five neighbors enter a town festival contest with no idea what they are doing.","color":"green"},
+ {"id":"small-hours","title":"Small Hours","year":2025,"genre":"Drama","minutes":95,"description":"A night-shift baker finds unexpected friendship at the bus terminal.","color":"violet"},
+ {"id":"comet-cafe","title":"Comet Cafe","year":2025,"genre":"Comedy","minutes":93,"description":"A diner crew handles a chaotic reunion during a meteor shower.","color":"amber"}
+]
