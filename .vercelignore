@@ -1,0 +1,12 @@
+.git
+.venv
+*.sqlite3
+.env*
+tests
+index.html
+index.css
+responsive.css
+logo.svg
+tv.png
+*.jpg
+*.m4v
